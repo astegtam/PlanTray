@@ -1,0 +1,5 @@
+*.ini
+*.ini.tmp
+*.obj
+*.pdb
+.vs/
